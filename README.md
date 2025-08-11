@@ -300,14 +300,4 @@ This project is provided as-is for educational and research purposes. Please ens
 - Automated compliance checking
 - Real-time guideline updates
 
-## 📞 Support
-
-For issues or questions:
-1. Check the troubleshooting section
-2. Review test outputs
-3. Examine log files for error details
-4. Verify all dependencies are installed
-
----
-
-**Happy Crawling and Parsing! 🕷️📚🔍** 
+ 
